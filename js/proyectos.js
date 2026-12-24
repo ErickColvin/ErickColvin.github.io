@@ -104,7 +104,7 @@ window.PROYECTOS = [
     },
     tecnologias: ["TypeScript", "React", "Vite", "Express 5", "PostgreSQL", "Prisma", "Zod", "GitHub Actions"],
     lenguajes: { TypeScript: 1895929, JavaScript: 35314, CSS: 2878, HTML: 592 },
-    commits: 98,
+    commits: 99,
     captura: "assets/proyectos/tracelink.jpg",
     enlaces: { demo: "https://erickcolvin.github.io/tracelink-preview/" },
     en: {
@@ -160,7 +160,7 @@ window.PROYECTOS = [
       resultado: "Se instala con Docker en un equipo propio. Cada fase documenta sus decisiones y los errores que se corrigieron."
     },
     tecnologias: [".NET 10", "C#", "React", "TypeScript", "Ollama", "SQLite", "Docker"],
-    lenguajes: { "C#": 1053213, TypeScript: 157997, PowerShell: 3877, Dockerfile: 1872, Shell: 1293, HTML: 371, CSS: 199 },
+    lenguajes: { "C#": 1044660, TypeScript: 157242, PowerShell: 2314, Dockerfile: 1872, Shell: 1293, HTML: 371, CSS: 199 },
     commits: 18,
     captura: "assets/proyectos/finanzas.jpg",
     enlaces: { demo: "https://erickcolvin.github.io/finanzas-preview/" },
@@ -188,59 +188,59 @@ window.PROYECTOS = [
     }
   },
   {
-    id: "santa-marta",
-    nombre: "Condominio Santa Marta",
-    repo: "santa-marta-preview",
+    id: "eugenia-merina",
+    nombre: "Condominio Eugenia Merina",
+    repo: "eugenia-merina-preview",
     inicio: "2026-10",
     periodo: "2026",
     rol: "Diseño y desarrollo del MVP",
     estado: "privado",
     icono: "edificio",
     categorias: ["fullstack"],
-    resumen: "MVP para administrar un condominio de 306 casas, con perfiles de residente, administración, comité y portería.",
+    resumen: "MVP para administrar un condominio de 306 casas, con perfiles de residente, administración y portería.",
     puntos: [
-      "Cobranza y pagos (simulados) con Mercado Pago, multas, convenios, asambleas con voto en línea y encomiendas.",
-      "Verificación en dos pasos (TOTP) para la administración y permisos por perfil.",
-      "Auditoría inalterable: registro encadenado por hash, con verificación de integridad y exportación a CSV.",
-      "Modo demostración: las mismas reglas de negocio corren en el navegador, sin servidor."
+      "Emisión del gasto común por alícuota, importación del padrón, multas, convenios de pago y asambleas con voto en línea.",
+      "Portería con encomiendas y visitas del día; los pagos con Mercado Pago son simulados.",
+      "Cuentas por invitación con enlaces de un solo uso, recuperación de contraseña y 2FA (TOTP) para la administración.",
+      "Auditoría encadenada por hash, con verificación de integridad y exportación a CSV."
     ],
     nota: "La demo usa datos ficticios y se puede cambiar de perfil desde la barra superior.",
     flujo: ["SPA con Vite", "API Express 5", "SQLite (node:sqlite)", "Auditoría con hash"],
     caso: {
-      reto: "Administrar 306 casas implica cobros, multas, asambleas y portería, normalmente repartidos entre planillas y grupos de WhatsApp.",
+      reto: "Administrar 306 casas implica cobros, multas, asambleas y portería, que suelen quedar repartidos entre planillas y mensajes.",
       decisiones: [
-        "Un perfil por rol (residente, administración, comité y portería): cada uno ve solo lo que necesita.",
-        "Auditoría inalterable: cada cambio queda en un registro encadenado por hash que se puede verificar y exportar.",
+        "Un perfil por rol (residente, administración y portería): cada uno ve solo lo que necesita.",
+        "Auditoría encadenada: cada cambio queda en un registro por hash que se puede verificar y exportar.",
         "Las reglas de negocio viven en un solo módulo que usan el servidor y la demo, así ambos se comportan igual."
       ],
-      cifras: [["306", "casas modeladas"], ["4", "perfiles con permisos"], ["2FA", "para la administración"]],
-      resultado: "MVP listo para mostrar a la comunidad. Los pagos con Mercado Pago todavía son simulados."
+      cifras: [["306", "casas modeladas"], ["3", "perfiles con permisos"], ["2FA", "para la administración"]],
+      resultado: "MVP con datos ficticios, aún sin usarse en producción. Los pagos con Mercado Pago son simulados."
     },
     tecnologias: ["JavaScript", "Vite", "Express 5", "SQLite", "TOTP"],
-    lenguajes: { JavaScript: 287248, CSS: 60545, HTML: 3781 },
-    commits: 12,
-    captura: "assets/proyectos/santa-marta.jpg",
-    enlaces: { demo: "https://erickcolvin.github.io/santa-marta-preview/" },
+    lenguajes: { JavaScript: 389553, CSS: 63602, HTML: 3796 },
+    commits: 15,
+    captura: "assets/proyectos/eugenia-merina.jpg",
+    enlaces: { demo: "https://erickcolvin.github.io/eugenia-merina-preview/" },
     en: {
       rol: "MVP design and development",
-      resumen: "MVP to manage a 306-home gated community, with resident, management, committee and front-desk profiles.",
+      resumen: "MVP to manage a 306-home gated community, with resident, management and front-desk profiles.",
       puntos: [
-        "Billing and (simulated) Mercado Pago payments, fines, payment plans, online voting at meetings and parcel tracking.",
-        "Two-step verification (TOTP) for management and per-profile permissions.",
-        "Tamper-proof audit trail: a hash-chained log with integrity checks and CSV export.",
-        "Demo mode: the same business rules run in the browser, no server needed."
+        "Monthly fee billing by ownership share, owner-registry import, fines, payment plans and online voting at meetings.",
+        "Front desk with parcels and the day's visitors; Mercado Pago payments are simulated.",
+        "Invitation-based accounts with single-use links, password recovery and 2FA (TOTP) for management.",
+        "Hash-chained audit trail with integrity checks and CSV export."
       ],
       nota: "The demo uses fictional data (in Spanish); switch profiles from the top bar.",
       flujo: ["Vite SPA", "Express 5 API", "SQLite (node:sqlite)", "Hash-chained audit"],
       caso: {
-        reto: "Running 306 homes means billing, fines, meetings and a front desk, usually scattered across spreadsheets and WhatsApp groups.",
+        reto: "Running 306 homes means billing, fines, meetings and a front desk, often scattered across spreadsheets and messages.",
         decisiones: [
-          "One profile per role (resident, management, committee, front desk): each one sees only what it needs.",
-          "Tamper-proof audit: every change goes into a hash-chained log that can be verified and exported.",
+          "One profile per role (resident, management, front desk): each one sees only what it needs.",
+          "Chained audit: every change goes into a hash-linked log that can be verified and exported.",
           "Business rules live in a single module shared by the server and the demo, so both behave the same."
         ],
-        cifras: [["306", "homes modeled"], ["4", "permission profiles"], ["2FA", "for management"]],
-        resultado: "MVP ready to show the community. Mercado Pago payments are still simulated."
+        cifras: [["306", "homes modeled"], ["3", "permission profiles"], ["2FA", "for management"]],
+        resultado: "MVP with fictional data, not used in production yet. Mercado Pago payments are simulated."
       }
     }
   },
@@ -256,25 +256,25 @@ window.PROYECTOS = [
     categorias: ["web"],
     resumen: "Sitio de venta de Rayo, un optimizador de FPS para Windows, en su propio dominio: rayofps.cl.",
     puntos: [
-      "Publicado en su propio dominio, rayofps.cl, con Netlify.",
+      "Publicado en su propio dominio, rayofps.cl, con Cloudflare Pages, en español, inglés y portugués.",
       "Navegación por pantallas con barra inferior, como una app; las animaciones respetan «reducir movimiento».",
-      "Cifras tomadas del repositorio del producto: 87 optimizaciones y configuraciones para 18 juegos.",
+      "Cifras tomadas del repositorio del producto: 86 optimizaciones y configuraciones para 35 juegos.",
       "Compra en una ventana: Mercado Pago o transferencia, y la licencia llega por un ticket de Discord."
     ],
     flujo: ["Repo del producto", "Sitio por pantallas", "Descarga gratis", "Mercado Pago o transferencia", "Licencia por Discord"],
     caso: {
-      reto: "El creador de Rayo necesitaba explicar qué hace el optimizador y venderlo sin montar un servidor de pagos.",
+      reto: "Explicar qué hace un optimizador que se instala en el PC, dar confianza y venderlo sin montar un servidor de pagos.",
       decisiones: [
         "Las cifras salen del repositorio del producto, no de un resumen: así la página no promete de más.",
         "Compra sin backend: links de pago de Mercado Pago o transferencia, y una planilla de Google Sheets (Apps Script) que registra los pedidos.",
         "Contra el spam: tokens HMAC de un solo uso, tiempo mínimo de llenado y límite de intentos."
       ],
-      cifras: [["87", "optimizaciones explicadas"], ["18", "juegos con configuración"], ["0", "servidores que mantener"]],
-      resultado: "En línea en rayofps.cl, con planes Pro y Elite de pago único. Las licencias se entregan a mano por un ticket de Discord."
+      cifras: [["86", "optimizaciones explicadas"], ["35", "juegos con configuración"], ["0", "servidores que mantener"]],
+      resultado: "En línea en rayofps.cl, con planes Pro y Elite: pago único en 2026 y suscripción mensual desde 2027. Las licencias se entregan a mano por un ticket de Discord."
     },
-    tecnologias: ["HTML", "CSS", "JavaScript", "Apps Script", "Netlify"],
-    lenguajes: { HTML: 55750, CSS: 51938, JavaScript: 33306 },
-    commits: 19,
+    tecnologias: ["HTML", "CSS", "JavaScript", "Apps Script", "Cloudflare Pages"],
+    lenguajes: { HTML: 328189, CSS: 73806, JavaScript: 63546 },
+    commits: 143,
     captura: "assets/proyectos/rayo.jpg",
     enlaces: { demo: "https://rayofps.cl/" },
     en: {
@@ -282,21 +282,21 @@ window.PROYECTOS = [
       nombre: "Rayo · Sales site",
       resumen: "Sales site for Rayo, an FPS optimizer for Windows, on its own domain: rayofps.cl.",
       puntos: [
-        "Live on its own domain, rayofps.cl, hosted on Netlify.",
+        "Live on its own domain, rayofps.cl, on Cloudflare Pages, in Spanish, English and Portuguese.",
         "Screen-by-screen navigation with a bottom bar, like an app; animations respect “reduce motion”.",
-        "Figures pulled from the product's repository: 87 optimizations and configs for 18 games.",
+        "Figures pulled from the product's repository: 86 optimizations and configs for 35 games.",
         "Checkout in one window: Mercado Pago or bank transfer, and the license arrives through a Discord ticket."
       ],
       flujo: ["Product repo", "Screen-based site", "Free download", "Mercado Pago or transfer", "License via Discord"],
       caso: {
-        reto: "Rayo's creator needed to explain what the optimizer does and sell it without running a payment server.",
+        reto: "Explain what an optimizer you install on your PC does, earn trust and sell it without running a payment server.",
         decisiones: [
           "Figures come from the product's repository, not from a summary, so the page never over-promises.",
           "No backend: Mercado Pago payment links or bank transfer, plus a Google Sheets log (Apps Script) that records orders.",
           "Against spam: single-use HMAC tokens, a minimum fill time and rate limits."
         ],
-        cifras: [["87", "optimizations explained"], ["18", "game configs"], ["0", "servers to maintain"]],
-        resultado: "Live at rayofps.cl, with one-time Pro and Elite plans. License keys are delivered by hand through a Discord ticket."
+        cifras: [["86", "optimizations explained"], ["35", "game configs"], ["0", "servers to maintain"]],
+        resultado: "Live at rayofps.cl, with Pro and Elite plans: one-time payment in 2026, monthly subscription from 2027. License keys are delivered by hand through a Discord ticket."
       }
     }
   }

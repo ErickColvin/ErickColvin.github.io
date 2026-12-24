@@ -21,7 +21,7 @@ Los guiones salen únicamente de lo que `js/proyectos.js` dice de cada proyecto.
 | Automatización RPA · Auditorías 5S+ | `automatizacion` | 16:9 (9:16 si la app se usa en teléfono) | `automatizacion.mp4`, `automatizacion.jpg` |
 | TraceLink V2 · CH Market | `tracelink` | 16:9 | `tracelink.mp4`, `tracelink.jpg` |
 | Finanzas Personales | `finanzas` | 16:9 | `finanzas.mp4`, `finanzas.jpg` |
-| Condominio Santa Marta | `santa-marta` | 16:9 | `santa-marta.mp4`, `santa-marta.jpg` |
+| Condominio Eugenia Merina | `eugenia-merina` | 16:9 | `eugenia-merina.mp4`, `eugenia-merina.jpg` |
 | Rayo · Sitio de venta | `rayo` | 9:16 | `rayo.mp4`, `rayo.jpg` |
 
 Cuando los archivos estén, se agrega al proyecto (ejemplo para TraceLink):
@@ -43,7 +43,7 @@ video: {
 ## Especificaciones técnicas
 
 - **Duración:** 30 a 45 segundos, 4 a 6 tomas. Sin introducción ni logo: la primera toma ya muestra el producto.
-- **Formato 16:9 (1920×1080, o 1280×720 si pesa mucho):** para lo que se usa en escritorio con tablas, paneles y dashboards (TraceLink, Finanzas, Santa Marta). En vertical esas interfaces quedarían ilegibles.
+- **Formato 16:9 (1920×1080, o 1280×720 si pesa mucho):** para lo que se usa en escritorio con tablas, paneles y dashboards (TraceLink, Finanzas, Eugenia Merina). En vertical esas interfaces quedarían ilegibles.
 - **Formato 9:16 (1080×1920):** para Rayo, porque el sitio se navega por pantallas con una barra inferior, como una app, y se ve mejor grabado en teléfono. El componente muestra el vertical completo, sin recortarlo, centrado y limitado en alto.
 - **Códec:** MP4 con H.264 (perfil High, `yuv420p`), 30 fps, con `faststart` para que empiece a reproducirse antes de terminar de bajar. WebM (VP9) es opcional: pesa menos y, si existe, el navegador lo usa primero.
 - **Peso:** ideal bajo 4 MB por video, máximo 6 MB. Se sirven desde GitHub Pages y muchas visitas llegan desde el teléfono.
@@ -91,9 +91,9 @@ Se graba en la demo pública (`erickcolvin.github.io/finanzas-preview`), con mov
 
 No se muestran Gmail ni Telegram reales. Si se quiere mostrar el aviso de Telegram, solo con una cuenta y datos de prueba.
 
-### Condominio Santa Marta — 16:9, unos 40 s
+### Condominio Eugenia Merina — 16:9, unos 40 s
 
-Se graba en la demo pública (`erickcolvin.github.io/santa-marta-preview`), con datos ficticios; el perfil se cambia desde la barra superior.
+Se graba en la demo pública (`erickcolvin.github.io/eugenia-merina-preview`), con datos ficticios; el perfil se cambia desde la barra superior.
 
 1. **Residente (8 s).** Vista del residente con su cobranza. Texto: «Un condominio de 306 casas en una sola app».
 2. **Pago simulado (7 s).** Iniciar un pago. Texto: «Pagos con Mercado Pago, todavía simulados».
@@ -109,8 +109,8 @@ Se graba en `rayofps.cl`, en teléfono o con el navegador en tamaño de teléfon
 
 1. **Inicio (6 s).** La primera pantalla del sitio. Texto: «Rayo: optimizador de FPS para Windows».
 2. **Navegación (6 s).** Pasar entre pantallas con la barra inferior. Texto: «Se navega por pantallas, como una app».
-3. **Qué hace (7 s).** La pantalla con las optimizaciones y los juegos. Texto: «87 optimizaciones y configuraciones para 18 juegos».
-4. **Planes (5 s).** Los planes Pro y Elite. Texto: «Pago único».
+3. **Qué hace (7 s).** La pantalla con las optimizaciones y los juegos. Texto: «86 optimizaciones y configuraciones para 35 juegos».
+4. **Planes (5 s).** Los planes Pro y Elite. Texto: «Pago único en 2026; desde 2027, suscripción mensual».
 5. **Compra (6 s).** Abrir la ventana de compra y mostrar las opciones, sin completar el pago ni escribir datos reales. Texto: «Mercado Pago o transferencia; la licencia llega por Discord».
 
 ### Automatización RPA · Auditorías 5S+ — 16:9 (o 9:16 si la app se usa en teléfono), unos 40 s
