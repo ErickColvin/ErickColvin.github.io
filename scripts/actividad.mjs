@@ -10,7 +10,7 @@ const DUENO = "ErickColvin";
 const REPOS = [
   "TraceLink",
   "finanzas-personales", "finanzas-personales-demo",
-  "condominio-santa-marta", "santa-marta-preview",
+  "condominio-santa-marta", "eugenia-merina-preview",
   "rayo-web"
 ];
 // Commits de equipos o de equipos sin cuenta vinculada: se reconocen por login o por nombre de autor
